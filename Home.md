@@ -7,12 +7,3 @@ Das Mikroskop ermöglicht 3D-Darstellungen von Objekten, die mit Hilfe des klass
 Das geplante Projektende ist im Sommer 2019, bis dahin befindet sich die Dokumentation und der Code hier auf diesem Repository noch im Aufbau. 
 
 Das Projekt HolMOS ist eine Kooperation des [Freiburg-Seminars für Mathematik und Naturwissenschaften](https://freiburg-seminar.de/stichwort/holmos/) und des [Fraunhofer-Instituts für Physikalische Messtechnik IPM](https://www.ipm.fraunhofer.de) in Freiburg. 
-
-## Inhalt
-
-* [Tutorials zum Aufbau]()
-* Tutorials zur Nutzung
-* Ideen für Präparate
-* Physikalische Grundlagen
-* Einkaufsliste
-
