@@ -1,3 +1,6 @@
+# HolMOS – Digital-holographisches Mikroskop für OpenScience
+
+
 In diesem Projekt wird ein digital-holographisches Mikroskop entwickelt, das für Schulen, Bildungseinrichtungen und alle Interessierten erschwinglich sein soll. Die Komponenten sind entweder günstig zu kaufen oder per 3D-Druck herstellbar und können selbst mit Hilfe von Anleitungen zusammen gebaut werden. 
 
 Das Mikroskop ermöglicht 3D-Darstellungen von Objekten, die mit Hilfe des klassischen Lichtmikroskops weniger gut erforschbar sind. 
