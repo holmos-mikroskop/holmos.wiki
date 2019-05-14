@@ -1,4 +1,3 @@
-
 # Inbetriebnahme von Raspberry Pi und Kamera
 
 ![Raspberry Pi](https://github.com/holmos-mikroskop/holmos/blob/master/raspberry-pi-draufsicht.jpg)
@@ -79,21 +78,24 @@ sudo ifup wlan0
 Und fertig - der Raspberry loggt sich nun automatisch in das WLAN ein, sofern es in Reichweite ist.
 
 ## Kamera anschließen und aktivieren
+
 {{ :unterricht:2016-2017physik-angewandte-physik-praktisch-real:ap1:bilder:raspi-camera.jpeg?direct&200|Die Raspberry Pi Camera}}
+
 Um die Raspberry Pi Kamera (kurz Cam) zu benutzen, muss sie zuvor angeschlossen und aktiviert werden. Die blaue Seite des Flachbandkabels muss hierbei in Richtung LAN-Port (Raspi-Seite) bzw. weg von der Platine (Cam-Seite) zeigen. Um den Flachbandverbinder zu "entsperren", muss er vorsichtig angehoben werden. Sobald das Kabel steckt wieder vorsichtig zudrücken.
 
 
 Die Aktivierung erfolgt dann über folgenden Befehl:
- `` 
+ `sudo raspi-config` 
 Mithilfe der Pfeiltasten und der Enter-Taste navigiert man dann zum fünften Menüpunkt, wählt ihn an und bestätigt den Dialog mit //<Yes>//. Die Kamera ist nun aktiviert und kann getestet werden:
 
- `` 
+ `raspi-still -o image.jpeg` 
 Der //raspi-still//-Befehl nimmt ein Foto auf und speichert es (hier) unter image.jpeg. Mithilfe eines Dateibrowsers lässt sich dieses dann betrachten.
 
 Es folgen zwei historisch wichtige Bilder: Es handelt sich um die ersten, jemals aufgenommenen Bilder der AG!
 
 
 ![Das erste Bild überhaupt](https://github.com/holmos-mikroskop/holmos/blob/master/first-light.jpg) ![Das zweite Bild überhaupt](https://github.com/holmos-mikroskop/holmos/blob/master/second-image.jpg)
+
 
 ## Kamera mit Python
 Neben den Commandline-Tools __raspistill__ und __raspivid__ gibt es auch noch ein Python-Interface. Um das in OpenCV zu integrieren, gibt es [[ unterricht:2016-2017:physik-angewandte-physik-praktisch-real/opencv|diesen]] Artikel. Das entsprechende Modul heißt picamera und ist bereits auf dem Raspberry Pi vorinstalliert, andernfalls kann es mit __apt install python3-picamera__ installiert werden.
