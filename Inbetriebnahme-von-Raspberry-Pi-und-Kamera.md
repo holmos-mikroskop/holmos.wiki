@@ -89,7 +89,8 @@ Die Aktivierung erfolgt dann über folgenden Befehl:
 Mithilfe der Pfeiltasten und der Enter-Taste navigiert man dann zum fünften Menüpunkt, wählt ihn an und bestätigt den Dialog mit __<Yes>__. Die Kamera ist nun aktiviert und kann getestet werden:
 
  `raspi-still -o image.jpeg` 
-Der //raspi-still//-Befehl nimmt ein Foto auf und speichert es (hier) unter image.jpeg. Mithilfe eines Dateibrowsers lässt sich dieses dann betrachten.
+
+Der __raspi-still__-Befehl nimmt ein Foto auf und speichert es (hier) unter image.jpeg. Mithilfe eines Dateibrowsers lässt sich dieses dann betrachten.
 
 Es folgen zwei historisch wichtige Bilder: Es handelt sich um die ersten, jemals aufgenommenen Bilder der AG!
 
