@@ -1,1 +1,1 @@
-![Raspberry Pi](https://github.com/holmos-mikroskop/holmos/blob/master/img_20170223_180648.jpg)
+![Raspberry Pi](https://github.com/holmos-mikroskop/holmos/blob/master/raspberry-pi-draufsicht.jpg)
