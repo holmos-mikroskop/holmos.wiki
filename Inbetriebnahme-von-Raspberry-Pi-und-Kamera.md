@@ -86,7 +86,7 @@ Um die Raspberry Pi Kamera (kurz Cam) zu benutzen, muss sie zuvor angeschlossen 
 
 Die Aktivierung erfolgt dann über folgenden Befehl:
  `sudo raspi-config` 
-Mithilfe der Pfeiltasten und der Enter-Taste navigiert man dann zum fünften Menüpunkt, wählt ihn an und bestätigt den Dialog mit //<Yes>//. Die Kamera ist nun aktiviert und kann getestet werden:
+Mithilfe der Pfeiltasten und der Enter-Taste navigiert man dann zum fünften Menüpunkt, wählt ihn an und bestätigt den Dialog mit __<Yes>__. Die Kamera ist nun aktiviert und kann getestet werden:
 
  `raspi-still -o image.jpeg` 
 Der //raspi-still//-Befehl nimmt ein Foto auf und speichert es (hier) unter image.jpeg. Mithilfe eines Dateibrowsers lässt sich dieses dann betrachten.
@@ -110,7 +110,7 @@ cam.start_preview()
 time.sleep(6)              # Wait 6 seconds
 cam.stop_preview()
 ```
-Dieses Programm erstellt ein PiCamera-Objekt, das verschiedene Funktionen und Parameter bereithält. Eine der Methoden ist //start_preview//, welche das aktuelle Kamerabild auf dem angeschlossenen Monitor anzeigt (( Ist man allerdings über VNC verbunden, ist nichts zu sehen, da die Anzeige von der GPU übernommen wird und direkt auf den sogenannten framebuffer geschrieben wird -- nicht in ein X window )).
+Dieses Programm erstellt ein PiCamera-Objekt, das verschiedene Funktionen und Parameter bereithält. Eine der Methoden ist //start_preview//, welche das aktuelle Kamerabild auf dem angeschlossenen Monitor anzeigt. Ist man allerdings über VNC verbunden, ist nichts zu sehen, da die Anzeige von der GPU übernommen wird und direkt auf den sogenannten framebuffer geschrieben wird -- nicht in ein X window.
 
 ## Links
 * Offizieller englischer Quickstart-Guide[https://www.raspberrypi.org/learning/hardware-guide/quickstart/](https://www.raspberrypi.org/learning/hardware-guide/quickstart/)
