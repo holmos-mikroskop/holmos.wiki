@@ -1,3 +1,5 @@
+# Auswertung in C++
+
 ![Screenshot GUI Fourier](https://github.com/holmos-mikroskop/holmos/blob/master/screenshot-gui-qt-fourier.png)
 
 [gui-qt](https://github.com/holmos-frs/gui-qt|gui-qt), der die Rohbilder auf dem Raspberry Pi mit der Kamera aufnimmt und über HTTP verfügbar macht, und gui-qt, das die Bilder dort abholt und die Phaseninformation zurückrechnet.
