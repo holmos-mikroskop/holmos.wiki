@@ -111,7 +111,7 @@ cam.start_preview()
 time.sleep(6)              # Wait 6 seconds
 cam.stop_preview()
 ```
-Dieses Programm erstellt ein PiCamera-Objekt, das verschiedene Funktionen und Parameter bereithält. Eine der Methoden ist //start_preview//, welche das aktuelle Kamerabild auf dem angeschlossenen Monitor anzeigt. Ist man allerdings über VNC verbunden, ist nichts zu sehen, da die Anzeige von der GPU übernommen wird und direkt auf den sogenannten framebuffer geschrieben wird -- nicht in ein X window.
+Dieses Programm erstellt ein PiCamera-Objekt, das verschiedene Funktionen und Parameter bereithält. Eine der Methoden ist _start_preview_, welche das aktuelle Kamerabild auf dem angeschlossenen Monitor anzeigt. Ist man allerdings über VNC verbunden, ist nichts zu sehen, da die Anzeige von der GPU übernommen wird und direkt auf den sogenannten framebuffer geschrieben wird -- nicht in ein X window.
 
 ## Links
 * [Offizieller englischer Quickstart-Guide](https://www.raspberrypi.org/learning/hardware-guide/quickstart/)
