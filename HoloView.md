@@ -20,7 +20,7 @@ sudo apt install python3-holoview
 ```
 
 
-==== Start =====
+### Start
 Momentan gibt es noch keine Desktopverknüpfung für HoloView, deshalb muss es ebenfalls aus der Konsole heraus gestartet werden. Dazu einfach `holoview` als Befehl eingeben.
 
 ### Beispiel 1: Einfache Bildanzeige
