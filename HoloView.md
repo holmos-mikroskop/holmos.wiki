@@ -55,7 +55,7 @@ plt.plot(xaverages)
 
 Hierfür wird zuerst mithilfe von matplotlib eine neue Figur angelegt. Zusätlich initialisieren wir noch ein leeres Array, das den Durchschnitt der Werte auf der y-Achse für jeden Punkt auf der x-Achse enthält.
 
-Dann iteriert das Skript über die x-Achse. Da die erste Dimension des Bildes die y-Achse ist, bringen wir zuerst die x-Achse an die erste Stelle (mit _np.rollaxis_ ), um später leichter den Durchschnitt an dieser Position errechnen zu können. Innerhalb der Schleife wird dieser Wert von numpy errechnet und an das Array angehängt (//xaverages.append//).
+Dann iteriert das Skript über die x-Achse. Da die erste Dimension des Bildes die y-Achse ist, bringen wir zuerst die x-Achse an die erste Stelle (mit _np.rollaxis_ ), um später leichter den Durchschnitt an dieser Position errechnen zu können. Innerhalb der Schleife wird dieser Wert von numpy errechnet und an das Array angehängt (_xaverages.append_).
 
 Wenn das Array mit den Werten gefüllt ist, wird es einfach an matplotlib übergeben. In dem ausgegebenen Graphen lässt sich sowohl der Anstieg der Rotanteile in der rechten Bildhälfte erkennen, als auch die einzelnen Streifen des Originalbildes.
 
