@@ -5,17 +5,17 @@
 
 Legt das Bild, welches ihr auswerten wollt, in den selben Ordner wie die heruntergeladenen Dateien.
 
-### Linux
+## Auswertung unter Linux
 Öffnet ein Terminal im Ordner und gebt folgenden Befehl ein: 
 
-``` python
+```
 python3 einfache-auswertung.py <Name der Bilddatei>
 ```
 
 ![Einfache Auswertung 001](https://github.com/holmos-mikroskop/holmos/blob/master/einfache-auswertung_001.png)
 
 
-### Windows
+## Auswertung unter Windows
 Hierfür benötigt ihr Anaconda
 
 1. Öffnet die Anaconda Prompt. 
@@ -26,7 +26,7 @@ Hierfür benötigt ihr Anaconda
 python einfache-auswertung.py <Name der Bilddatei>
 ```
 
-## Auswertung
+## Durchführen der Auswertung
 Es öffnet sich ein Fenster mit der FFT des Bildes, in dem man dann mit Hilfe des Zoomes und des Mauszeigers den Mittelpunkt des Satelliten herausfinden kann. Diesen muss man sich (leider noch) notieren. Dann dieses Fenster schließen.
 
 ![Einfache Auswertung 002](https://github.com/holmos-mikroskop/holmos/blob/master/einfache-auswertung_002.png)
@@ -36,11 +36,9 @@ Die notierten Koordinaten nun im Terminal eingeben.
 
 ![Einfache Auswertung 003](https://github.com/holmos-mikroskop/holmos/blob/master/einfache-auswertung_003.png)
 
-
 Nun noch ENTER drücken und warten, ca. eine halbe Minute. Dann erscheint die Auswertung in einem neuen Fenster.
 
 ![Einfache Auswertung 004](https://github.com/holmos-mikroskop/holmos/blob/master/einfache-auswertung_004.png)
-
 
 Für eine 3D Ansicht im Browser einfach ein Doppelklick im Ordner auf die index.html und der Browser öffnet sich und man kann sich mit der Maus auf dem Objekt umsehen und reinzoomen. 
 
