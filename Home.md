@@ -8,7 +8,5 @@ Das geplante Projektende ist im Sommer 2019, bis dahin befindet sich die Dokumen
 
 Das Projekt HolMOS ist eine Kooperation des [Freiburg-Seminars für Mathematik und Naturwissenschaften](https://freiburg-seminar.de/stichwort/holmos/) und des [Fraunhofer-Instituts für Physikalische Messtechnik IPM](https://www.ipm.fraunhofer.de) in Freiburg. 
 
-![Freiburg-Seminar Logo](https://intern.freiburg-seminar.de/_media/holmos-doku/logo_freiburg_seminar.png)
 
-![fraunhofer Fraunhofer-Institut für Physikalische Messtechnik IPM Logo](https://intern.freiburg-seminar.de/_media/holmos-doku/fraunhofer-ipm-logo.png)
 
