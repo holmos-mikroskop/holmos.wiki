@@ -99,7 +99,7 @@ Es folgen zwei historisch wichtige Bilder: Es handelt sich um die ersten, jemals
 
 
 ## Kamera mit Python
-Neben den Commandline-Tools _raspistill_ und _raspivid_ gibt es auch noch ein Python-Interface. Um das in OpenCV zu integrieren, gibt es [[ unterricht:2016-2017:physik-angewandte-physik-praktisch-real/opencv|diesen]] Artikel. Das entsprechende Modul heißt picamera und ist bereits auf dem Raspberry Pi vorinstalliert, andernfalls kann es mit _apt install python3-picamera_ installiert werden.
+Neben den Commandline-Tools _raspistill_ und _raspivid_ gibt es auch noch ein Python-Interface. Um das in OpenCV zu integrieren, gibt es [diesen Artikel](https://github.com/holmos-mikroskop/holmos/wiki/OpenCV---Zugriff-auf-die-Kamera). Das entsprechende Modul heißt picamera und ist bereits auf dem Raspberry Pi vorinstalliert, andernfalls kann es mit _apt install python3-picamera_ installiert werden.
 
 ### Initialisierung und Bildvorschau
 ``` python
