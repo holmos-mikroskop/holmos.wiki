@@ -3,11 +3,11 @@ CV steht für Computer Vision -- also die Bilderkennung und -auswertung mithilfe
 
 Wie wir später sehen werden ist das Skript, um ein Livebild von der Kamera darzustellen, inklusive Reglern für Kontrast, Sättigung und Helligkeit, nur 50 Zeilen lang.
 
-OpenCV ist für und in C/C++ geschrieben -- da wir aber keinem diese Sprache mit ihrer Komplexität zumuten möchten und der Raspberry Pi ohnehin nach der Programmiersprache Python benannt ist, nutzen wir die Python-//Bindings//.
+OpenCV ist für und in C/C++ geschrieben -- da wir aber keinem diese Sprache mit ihrer Komplexität zumuten möchten und der Raspberry Pi ohnehin nach der Programmiersprache Python benannt ist, nutzen wir die Python-_Bindings_.
 
 ## Installation
 ### DEBs (bevorzugt)
-OpenCV wurde von uns bereits kompiliert und in ein Softwarepaket im Debian-Format gepackt (//.deb//). Diese müssen nun nur noch auf den Raspberry Pi heruntergeladen werden:
+OpenCV wurde von uns bereits kompiliert und in ein Softwarepaket im Debian-Format gepackt _(.deb)_. Diese müssen nun nur noch auf den Raspberry Pi heruntergeladen werden:
 
 [https://ch-st.de/assets/downloads/OpenCV-3.2.0-armv7l-libs.deb](https://ch-st.de/assets/downloads/OpenCV-3.2.0-armv7l-libs.deb)
 
@@ -24,6 +24,7 @@ $ sudo dpkg -i OpenCV-3.2.0-armv7l-python.deb
 
 ### Kompilation
 Natürlich lässt sich OpenCV auch aus dem Sourcecode erstellen -- Kompilieren. Es ist deutlich komplizierter und zeitaufwendiger.
+
 #### Dependencies
 Um OpenCV zu kompilieren, werden andere Softwarepakete benötigt, auf denen das Projekt aufbaut. Zu diesen gehört beispielsweise ein Compiler, diverse Buildtools wie cmake oder auch andere Softwarebibliotheken.
 Folgende Pakete werden für die Erstellung benötigt:
