@@ -79,6 +79,7 @@ Und fertig - der Raspberry loggt sich nun automatisch in das WLAN ein, sofern es
 ## Kamera anschließen und aktivieren
 
 ![Abbildung fehlt](https://github.com/holmos-mikroskop/holmos/blob/master/abb-fehlt.png) 
+
 Abb.: Die Raspberry Pi Camera
 
 Um die Raspberry Pi Kamera (kurz Cam) zu benutzen, muss sie zuvor angeschlossen und aktiviert werden. Die blaue Seite des Flachbandkabels muss hierbei in Richtung LAN-Port (Raspi-Seite) bzw. weg von der Platine (Cam-Seite) zeigen. Um den Flachbandverbinder zu „entsperren“, muss er vorsichtig angehoben werden. Sobald das Kabel steckt wieder vorsichtig zudrücken.
