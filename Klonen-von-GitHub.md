@@ -16,8 +16,8 @@ Folgende Schritte für **jede** der Projektseiten durchführen!
 * * *
 
 ## 3. Auf den grünen Knopf „Clone or Download“ (rote Markierung in Bild 1) drücken
-{{ :unterricht:2016-2017:physik-angewandte-physik-praktisch-real:download_button.jpg?nolink&400|}}
 
+![Github klonen](https://github.com/holmos-mikroskop/holmos/blob/master/clone_link.jpg)
 
 ## 4. Es öffnet sich ein kleines Fenster mit einem Link (rote Markierung in Bild 2) , den Link kopieren
 
