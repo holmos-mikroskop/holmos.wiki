@@ -13,10 +13,9 @@ Da der Raspberry Pi selbst keinen persistenten Speicher besitzt, werden alle Arb
 
 Raspbian ist das meistverbreitete OS auf dem Raspberry. Es basiert auf der Linux-Distribution Debian und bietet eine Vielzahl an Softwarepaketen, die bereit gestellt werden.
 
-Das Betriebssystem kommt als Disk-Image(.img) und muss von der offiziellen Raspberry Pi Seite heruntergeladen werden: [https://www.raspberrypi.org/downloads/raspbian/](https://www.raspberrypi.org/downloads/raspbian/). Das obere Disk-Image enthält einen grafischen Desktop, während das untere namens "Raspbian Lite" nur über die Kommandozeile bedient werden kann.
+Das Betriebssystem kommt als Disk-Image(.img) und muss von der [offiziellen Raspberry Pi Seite heruntergeladen](https://www.raspberrypi.org/downloads/raspbian/) werden. Das obere Disk-Image enthält einen grafischen Desktop, während das untere namens „Raspbian Lite“ nur über die Kommandozeile bedient werden kann.
 
-[https://github.com/resin-io/etcher/raw/master/assets/icon.png](https://github.com/resin-io/etcher/raw/master/assets/icon.png)
-Es reicht nicht aus, die .img-Datei einfach auf die SD-Karte zu kopieren. Mithilfe von Etcher werden die Inhalte "gebrannt". Die Oberfläche dieses Programms ist selbsterklärend: Nachdem die SD-Karte an den Rechner gesteckt wurde, muss man die .img-Datei auswählen, danach die richtige(!) SD-Karte auswählen und mit einem Klick auf "Flash" den Vorgang abschließen.
+Es reicht nicht aus, die .img-Datei einfach auf die SD-Karte zu kopieren. Mithilfe von [Etcher](https://github.com/balena-io/etcher/) werden die Inhalte „gebrannt“. Die Oberfläche dieses Programms ist selbsterklärend: Nachdem die SD-Karte an den Rechner gesteckt wurde, muss man die .img-Datei auswählen, danach die richtige(!) SD-Karte auswählen und mit einem Klick auf „Flash“ den Vorgang abschließen.
 
 Das Brennen des Disk-Images kann je nach Geschwindigkeit der SD-Karte einige Minuten dauern.
 
@@ -27,7 +26,7 @@ Ist der Vorgang abgeschlossen, ist das Raspbian Betriebssystem erfolgreich insta
 Um die Ausgabe des Raspberry auch sehen zu können, muss man den HDMI-Port mit einem entsprechenden Kabel mit dem Monitor verbinden. Zusätzlich muss eine USB-Tastatur angeschlossen werden.
 
 ### Schritt 3: Strom anschließen und hochfahren
-Auf der kleinen Platine des Raspberry ist kein Einschaltknopf vorhanden. Ein einfaches Anschließen des Stroms mit dem Micro-USB-Kabel reicht aus, um den Bootvorgang zu starten. Nach dem Hochfahren erscheint die Meldung __raspberrypi login:__ und man kann sich mit dem Benutzer __pi__ und dem Passwort __raspberry__ einloggen.
+Auf der kleinen Platine des Raspberry ist kein Einschaltknopf vorhanden. Ein einfaches Anschließen des Stroms mit dem Micro-USB-Kabel reicht aus, um den Bootvorgang zu starten. Nach dem Hochfahren erscheint die Meldung _raspberrypi login:_ und man kann sich mit dem Benutzer _pi_ und dem Passwort _raspberry_ einloggen.
 
 ```
 raspberrypi login: pi
@@ -46,9 +45,9 @@ pi@raspberrypi:~ $
 ## Setup-Methode 2: Nur mit Tastatur
 Ist gerade einmal kein Bildschirm griffbereit, lässt sich der Raspberry Pi auch mit einem Netzwerkkabel(Ethernet) blind aufsetzen. Diese Methode ist aber deutlich komplizierter und wird nur empfohlen, wenn sich wirklich kein HDMI-Kabel und Monitor im Umkreis von 5 Kilometern befindet.
 
-Zuerst müssen Schritte 1-2 wie oben befolgt werden, aber anstatt eines Monitors wird ein beliebiger Rechner(vorzugsweise Linux) über ein LAN-Kabel verbunden. Einige Sekunden, nachdem man den Strom verbunden hat, ist der Raspberry hochgefahren. Dann gilt es, blind auf der Tastatur zu tippen: Zuerst Strg+Alt+F1, um ein Terminal zu "öffnen".
+Zuerst müssen Schritte 1-2 wie oben befolgt werden, aber anstatt eines Monitors wird ein beliebiger Rechner(vorzugsweise Linux) über ein LAN-Kabel verbunden. Einige Sekunden, nachdem man den Strom verbunden hat, ist der Raspberry hochgefahren. Dann gilt es, blind auf der Tastatur zu tippen: Zuerst Strg+Alt+F1, um ein Terminal zu „öffnen“.
 
-Danach muss der Benutzername __pi__ gefolgt von Enter sowie das Passwort __raspberry__ gefolgt von Enter eingetippt werden (Anmerkung: Standardmäßig ist Raspbian auf englisches Tastaturlayout eingestellt, daher kann es sein dass man als Passwort __raspberrz__ eingeben muss). Wenn alles geklappt hat, befindet man sich dann in der Shell. Dort wird dann der folgende Befehl ausgeführt: `$ sudo ipconfig eth0 192.168.100.20` Dieser setzt die IP-Adresse der Ethernet-Schnittstelle auf 192.168.100.20.
+Danach muss der Benutzername _pi_ gefolgt von Enter sowie das Passwort _raspberry_ gefolgt von Enter eingetippt werden (Anmerkung: Standardmäßig ist Raspbian auf englisches Tastaturlayout eingestellt, daher kann es sein dass man als Passwort _raspberrz_ eingeben muss). Wenn alles geklappt hat, befindet man sich dann in der Shell. Dort wird dann der folgende Befehl ausgeführt: `$ sudo ipconfig eth0 192.168.100.20` Dieser setzt die IP-Adresse der Ethernet-Schnittstelle auf 192.168.100.20.
 
 Da jetzt die IP-Adresse des Raspberrys bekannt und gesetzt ist, muss man lediglich dem Rechner eine IP-Adresse im selben Subnetz geben, z.B. 192.168.100.1.
 
@@ -58,16 +57,18 @@ Es wird empfohlen, danach eine WiFi-Verbindung oder ähnliches aufzubauen, da de
 ## WiFi-Verbindung aufbauen
 Um den eingebauten WLAN-Chip des Raspberry Pi zu nutzen, muss ein entsprechendes Netzwerk hinterlegt werden, in welches sich der Raspberry einloggt. Dies lässt sich einfach konfigurieren.
 
-Die Daten werden in die Datei __ /etc/wpa_supplicant/wpa_supplicant.conf __ eingetragen:
- `sudo nano /etc/wpa_supplicant/wpa_supplicant.conf` 
+Die Daten werden in die Datei `/etc/wpa_supplicant/wpa_supplicant.conf` eingetragen:
+
+    sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
+
 Dort müssen folgende Zeilen hinzugefügt werden:
 ```
 network={
-    ssid="Foo Wifi"
-    psk="123456789"
+    ssid=„Foo Wifi“
+    psk=„123456789“
 }
 ```
-"Foo Wifi" muss natürlich mit dem Namen des WLANs und "123456789" mit dem WLAN-Key ersetzt werden. Der Editor lässt sich mit Strg+O Strg+W beenden. Um die Änderung zu übernehmen, muss das Netzwerkinterface mit folgenden Befehlen neugestartet werden:
+„Foo Wifi“ muss natürlich mit dem Namen des WLANs und „123456789“ mit dem WLAN-Key ersetzt werden. Der Editor lässt sich mit Strg+O Strg+W beenden. Um die Änderung zu übernehmen, muss das Netzwerkinterface mit folgenden Befehlen neugestartet werden:
 ```
 sudo ifdown wlan0
 sudo ifup wlan0
@@ -77,18 +78,19 @@ Und fertig - der Raspberry loggt sich nun automatisch in das WLAN ein, sofern es
 
 ## Kamera anschließen und aktivieren
 
+**FOTO FEHLT!**
 {{ :unterricht:2016-2017physik-angewandte-physik-praktisch-real:ap1:bilder:raspi-camera.jpeg?direct&200|Die Raspberry Pi Camera}}
 
-Um die Raspberry Pi Kamera (kurz Cam) zu benutzen, muss sie zuvor angeschlossen und aktiviert werden. Die blaue Seite des Flachbandkabels muss hierbei in Richtung LAN-Port (Raspi-Seite) bzw. weg von der Platine (Cam-Seite) zeigen. Um den Flachbandverbinder zu "entsperren", muss er vorsichtig angehoben werden. Sobald das Kabel steckt wieder vorsichtig zudrücken.
+Um die Raspberry Pi Kamera (kurz Cam) zu benutzen, muss sie zuvor angeschlossen und aktiviert werden. Die blaue Seite des Flachbandkabels muss hierbei in Richtung LAN-Port (Raspi-Seite) bzw. weg von der Platine (Cam-Seite) zeigen. Um den Flachbandverbinder zu „entsperren“, muss er vorsichtig angehoben werden. Sobald das Kabel steckt wieder vorsichtig zudrücken.
 
 
 Die Aktivierung erfolgt dann über folgenden Befehl:
  `sudo raspi-config` 
-Mithilfe der Pfeiltasten und der Enter-Taste navigiert man dann zum fünften Menüpunkt, wählt ihn an und bestätigt den Dialog mit __<Yes>__. Die Kamera ist nun aktiviert und kann getestet werden:
+Mithilfe der Pfeiltasten und der Enter-Taste navigiert man dann zum fünften Menüpunkt, wählt ihn an und bestätigt den Dialog mit _<Yes>_. Die Kamera ist nun aktiviert und kann getestet werden:
 
  `raspi-still -o image.jpeg` 
 
-Der __raspi-still__-Befehl nimmt ein Foto auf und speichert es (hier) unter image.jpeg. Mithilfe eines Dateibrowsers lässt sich dieses dann betrachten.
+Der _raspi-still_-Befehl nimmt ein Foto auf und speichert es (hier) unter image.jpeg. Mithilfe eines Dateibrowsers lässt sich dieses dann betrachten.
 
 Es folgen zwei historisch wichtige Bilder: Es handelt sich um die ersten, jemals aufgenommenen Bilder der AG!
 
@@ -97,7 +99,7 @@ Es folgen zwei historisch wichtige Bilder: Es handelt sich um die ersten, jemals
 
 
 ## Kamera mit Python
-Neben den Commandline-Tools __raspistill__ und __raspivid__ gibt es auch noch ein Python-Interface. Um das in OpenCV zu integrieren, gibt es [[ unterricht:2016-2017:physik-angewandte-physik-praktisch-real/opencv|diesen]] Artikel. Das entsprechende Modul heißt picamera und ist bereits auf dem Raspberry Pi vorinstalliert, andernfalls kann es mit __apt install python3-picamera__ installiert werden.
+Neben den Commandline-Tools _raspistill_ und _raspivid_ gibt es auch noch ein Python-Interface. Um das in OpenCV zu integrieren, gibt es [[ unterricht:2016-2017:physik-angewandte-physik-praktisch-real/opencv|diesen]] Artikel. Das entsprechende Modul heißt picamera und ist bereits auf dem Raspberry Pi vorinstalliert, andernfalls kann es mit _apt install python3-picamera_ installiert werden.
 
 ### Initialisierung und Bildvorschau
 ``` python
@@ -112,9 +114,9 @@ cam.stop_preview()
 Dieses Programm erstellt ein PiCamera-Objekt, das verschiedene Funktionen und Parameter bereithält. Eine der Methoden ist //start_preview//, welche das aktuelle Kamerabild auf dem angeschlossenen Monitor anzeigt. Ist man allerdings über VNC verbunden, ist nichts zu sehen, da die Anzeige von der GPU übernommen wird und direkt auf den sogenannten framebuffer geschrieben wird -- nicht in ein X window.
 
 ## Links
-* Offizieller englischer Quickstart-Guide[https://www.raspberrypi.org/learning/hardware-guide/quickstart/](https://www.raspberrypi.org/learning/hardware-guide/quickstart/)
-* Raspbian Betriebssystem [https://raspbian.org](https://raspbian.org)
-* Debian Betriebssystem [https://debian.org](https://debian.org)
-* Etcher Tool [https://etcher.io](https://etcher.io)
-* englische Anleitung zur Benutzung der Kamera [https://www.raspberrypi.org/learning/getting-started-with-picamera/worksheet/](https://www.raspberrypi.org/learning/getting-started-with-picamera/worksheet/)
-* Dokumentation des picamera-Moduls [https://picamera.readthedocs.io](https://picamera.readthedocs.io)
+* [Offizieller englischer Quickstart-Guide](https://www.raspberrypi.org/learning/hardware-guide/quickstart/)
+* [Raspbian Betriebssystem](https://raspbian.org)
+* [Debian Betriebssystem](https://debian.org)
+* [Etcher Tool](https://etcher.io)
+* [Englische Anleitung zur Benutzung der Kamera](https://www.raspberrypi.org/learning/getting-started-with-picamera/worksheet/)
+* [Dokumentation des picamera-Moduls](https://picamera.readthedocs.io)
