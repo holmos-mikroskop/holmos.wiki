@@ -16,7 +16,7 @@ python3 einfache-auswertung.py <Name der Bilddatei>
 
 
 ## Auswertung unter Windows
-Hierfür benötigt ihr Anaconda
+Hierfür benötigt ihr [Anaconda](https://github.com/holmos-mikroskop/holmos/wiki/Installieren-von-Anaconda-zum-Anzeigen-von-Jupyter-Notebooks)
 
 1. Öffnet die Anaconda Prompt. 
 2. Navigiert zu dem Ordner in welchem das heruntergeladene Skript liegt, dies könnt ihr mithilfe der Befehle "cd .." machen, mit welchem ihr den übergeordneten Ordner kommt, "cd [name eines Ordners]" mit hilfe ihr einen Ordner öffnen könnt und "dir", welches euch alle Ordner im Verzeichnis anzeigt.
