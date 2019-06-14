@@ -1,4 +1,3 @@
-# HoloView
 Was ist HoloView? HoloView ist ein kleines Programm, das uns bei der Auswertung der aufgenommenen Interferenzbildern helfen wird. Zudem ermöglicht HoloView den Einstieg in das Schreiben von Python Scripts zur Bildauswertung.
 
 Hier ein Screenshot des Programms in Aktion:
