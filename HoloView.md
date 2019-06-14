@@ -82,7 +82,7 @@ sshfs pi@10.42.0.1 MountPi
 ![Gnome builder](https://github.com/holmos-mikroskop/holmos/blob/master/gnome-builder.png)
 
 * Mit der [IDE des GNOME Projekts](https://wiki.gnome.org/Apps/Builder/Features) kann HoloView bequem entwickelt werden
-* Das [Programm _devhelp_[(https://github.com/pygobject/pgi-docs-devhelp) zeigt zudem die Dokumentation der Python-Bindings an. 
+* Das [Programm _devhelp_](https://github.com/pygobject/pgi-docs-devhelp) zeigt zudem die Dokumentation der Python-Bindings an. 
 
 ##### Git
 
