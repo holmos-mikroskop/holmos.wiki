@@ -24,9 +24,9 @@ Die einzelnen Funktionen des Programms können über die verschiedenen Tabs ausg
 
 5. Über den Tab „Phase“ kann durch bestätigen des Feldes „unwrap phase“ das Phasenbild verstetigt werden.
 
-![Auswertung in C++, Schritt 2](https://github.com/holmos-mikroskop/holmos/blob/master/auswertung-c_002.png)
+![Auswertung in C++, Schritt 2](https://github.com/holmos-mikroskop/holmos/blob/master/auswertung-c_001.png)
 
-![Auswertung in C++, Schritt 3](https://github.com/holmos-mikroskop/holmos/blob/master/auswertung-c_003.png)
+![Auswertung in C++, Schritt 3](https://github.com/holmos-mikroskop/holmos/blob/master/auswertung-c_004.png)
 
 6. Anschließend kann man über den Tab „Pseudo 3D“ die 3D-Information der Probe ansehen.
 
