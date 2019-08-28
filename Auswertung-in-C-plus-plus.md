@@ -30,7 +30,7 @@ Die einzelnen Funktionen des Programms können über die verschiedenen Tabs ausg
 
 6. Anschließend kann man über den Tab „Pseudo 3D“ die 3D-Information der Probe ansehen.
 
-![Auswertung in C++, Schritt 4](https://github.com/holmos-mikroskop/holmos/blob/master/auswertung-c_004.png)
+![Auswertung in C++, Schritt 4](https://github.com/holmos-mikroskop/holmos/blob/master/auswertung-c_002.png)
  
 
 
