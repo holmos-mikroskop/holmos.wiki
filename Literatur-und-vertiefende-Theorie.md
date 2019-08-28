@@ -1,5 +1,3 @@
-# Literatur
-
 [An Interactive Guide To The Fourier Transform](https://betterexplained.com/articles/an-interactive-guide-to-the-fourier-transform/)
 
 
