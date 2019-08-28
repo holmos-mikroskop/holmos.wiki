@@ -78,7 +78,11 @@ Und fertig - der Raspberry loggt sich nun automatisch in das WLAN ein, sofern es
 
 ## Kamera anschließen und aktivieren
 
-![Abbildung fehlt](https://github.com/holmos-mikroskop/holmos/blob/master/abb-fehlt.png) 
+![Kamera anschließen](https://github.com/holmos-mikroskop/holmos/blob/master/kamera-anschliessen-01.jpg) 
+
+![Kamera anschließen](https://github.com/holmos-mikroskop/holmos/blob/master/kamera-anschliessen-02.jpg) 
+
+![Kamera anschließen](https://github.com/holmos-mikroskop/holmos/blob/master/kamera-anschliessen-03.jpg) 
 
 Abb.: Die Raspberry Pi Camera
 
