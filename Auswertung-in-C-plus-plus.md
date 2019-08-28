@@ -9,7 +9,7 @@ gui-qt kann ohne Probleme auch auf einem anderen Rechner ausgeführt werden, bei
 ##  Funktionsweise 
 1. Durch Aufruf des Skriptes ``holmos.sh`` auf dem Desktop der RasberryPi Oberfläche öffnet sich ein Fenster:
 
-![Auswertung in C++, Schritt 1](https://github.com/holmos-mikroskop/holmos/blob/master/auswertung-c_001.png)
+![Auswertung in C++, Schritt 1](https://github.com/holmos-mikroskop/holmos/blob/master/auswertung-c_003.png)
 
 Die einzelnen Funktionen des Programms können über die verschiedenen Tabs ausgewählt werden.
 
