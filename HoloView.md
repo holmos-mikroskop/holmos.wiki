@@ -2,7 +2,7 @@ Was ist HoloView? HoloView ist ein kleines Programm, das uns bei der Auswertung 
 
 Hier ein Screenshot des Programms in Aktion:
 
-![HoloView capture](https://github.com/holmos-mikroskop/holmos/blob/master/doku-img/holoview_capture.jpg)
+![HoloView capture](https://github.com/holmos-mikroskop/holmos/blob/master/doku-img/doku-img/holoview_capture.jpg)
 
 
 ## Nutzung
@@ -40,7 +40,7 @@ output_vars["txt"] = "Hello World"
 ### Beispiel 2: Bildanalyse
 HoloView kann auch für etwas komplexere Aufgaben eingesetzt werden. Für dieses Beispiel verwenden wir das erste Interferenzbild, das wir aufgenommen haben:
 
-![Erste Interferenz](https://github.com/holmos-mikroskop/holmos/blob/master/doku-img/erste_interferenz.png)
+![Erste Interferenz](https://github.com/holmos-mikroskop/holmos/blob/master/doku-img/doku-img/erste_interferenz.png)
 
 Mithilfe eines entsprechenden Skripts können wir auswerten, in welcher Form der Rotanteil von links nach rechts zunimmt.
 
@@ -58,7 +58,7 @@ Dann iteriert das Skript über die x-Achse. Da die erste Dimension des Bildes di
 
 Wenn das Array mit den Werten gefüllt ist, wird es einfach an matplotlib übergeben. In dem ausgegebenen Graphen lässt sich sowohl der Anstieg der Rotanteile in der rechten Bildhälfte erkennen, als auch die einzelnen Streifen des Originalbildes.
 
-![HoloView Capture](https://github.com/holmos-mikroskop/holmos/blob/master/doku-img/holoview_bsp2_figure1.jpg)
+![HoloView Capture](https://github.com/holmos-mikroskop/holmos/blob/master/doku-img/doku-img/holoview_bsp2_figure1.jpg)
 
 ## Entwicklung
 HoloView wird ebenfalls in der Python-Skriptsprache entwickelt. Das graphische Frontend wird mithilfe von Gtk angezeigt. Die Pythonbindings von Gtk heißen gi und werden mit dem Debian-Paket python3-gi installiert.
@@ -78,7 +78,7 @@ sshfs pi@10.42.0.1 MountPi
 ##### Tipp 2: GNOME Builder
 
 
-![Gnome builder](https://github.com/holmos-mikroskop/holmos/blob/master/doku-img/gnome-builder.png)
+![Gnome builder](https://github.com/holmos-mikroskop/holmos/blob/master/doku-img/doku-img/gnome-builder.png)
 
 * Mit der [IDE des GNOME Projekts](https://wiki.gnome.org/Apps/Builder/Features) kann HoloView bequem entwickelt werden
 * Das [Programm _devhelp_](https://github.com/pygobject/pgi-docs-devhelp) zeigt zudem die Dokumentation der Python-Bindings an. 
