@@ -17,11 +17,11 @@ Folgende Schritte für **jede** der Projektseiten durchführen!
 
 ## 3. Auf den grünen Knopf „Clone or Download“ drücken
 
-![Github klonen](https://github.com/holmos-mikroskop/holmos/blob/master/doku-img/doku-img/doku-img/download_button.jpg)
+![Github klonen](https://github.com/holmos-mikroskop/holmos/blob/master/doku-img/download_button.jpg)
 
 ## 4. Es öffnet sich ein kleines Fenster mit einem Link, den Link kopieren
 
-![Github klonen](https://github.com/holmos-mikroskop/holmos/blob/master/doku-img/doku-img/doku-img/clone_link.jpg)
+![Github klonen](https://github.com/holmos-mikroskop/holmos/blob/master/doku-img/clone_link.jpg)
 
 ## 5. Über Terminal Befehl eingeben:
 
