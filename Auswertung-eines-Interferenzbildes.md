@@ -27,7 +27,7 @@ plt.show()
 Warning: Cannot change to a different GUI toolkit: notebook. Using nbagg instead.
 
 
-![](https://github.com/holmos-mikroskop/holmos/blob/master/auswertung-01.png)
+![](https://github.com/holmos-mikroskop/holmos/blob/master/doku-img/auswertung-01.png)
 
 ``` python
 fourier_space = np.fft.fftshift(np.fft.fft2(image))
@@ -102,5 +102,5 @@ def onclick(event):
 fig.canvas.mpl_connect('button_press_event', onclick)
 
 ```
-![](https://github.com/holmos-mikroskop/holmos/blob/master/auswertung-02.png)
+![](https://github.com/holmos-mikroskop/holmos/blob/master/doku-img/auswertung-02.png)
 

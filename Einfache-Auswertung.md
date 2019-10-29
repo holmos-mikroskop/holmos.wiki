@@ -12,7 +12,7 @@ Legt das Bild, welches ihr auswerten wollt, in den selben Ordner wie die herunte
 python3 einfache-auswertung.py <Name der Bilddatei>
 ```
 
-![Einfache Auswertung 001](https://github.com/holmos-mikroskop/holmos/blob/master/einfache-auswertung_001.png)
+![Einfache Auswertung 001](https://github.com/holmos-mikroskop/holmos/blob/master/doku-img/einfache-auswertung_001.png)
 
 
 ## Auswertung unter Windows
@@ -29,16 +29,16 @@ python einfache-auswertung.py <Name der Bilddatei>
 ## Durchführen der Auswertung
 Es öffnet sich ein Fenster mit der FFT des Bildes, in dem man dann mit Hilfe des Zoomes und des Mauszeigers den Mittelpunkt des Satelliten herausfinden kann. Diesen muss man sich (leider noch) notieren. Dann dieses Fenster schließen.
 
-![Einfache Auswertung 002](https://github.com/holmos-mikroskop/holmos/blob/master/einfache-auswertung_002.png)
+![Einfache Auswertung 002](https://github.com/holmos-mikroskop/holmos/blob/master/doku-img/einfache-auswertung_002.png)
 
 
 Die notierten Koordinaten nun im Terminal eingeben.
 
-![Einfache Auswertung 003](https://github.com/holmos-mikroskop/holmos/blob/master/einfache-auswertung_003.png)
+![Einfache Auswertung 003](https://github.com/holmos-mikroskop/holmos/blob/master/doku-img/einfache-auswertung_003.png)
 
 Nun noch ENTER drücken und warten, ca. eine halbe Minute. Dann erscheint die Auswertung in einem neuen Fenster.
 
-![Einfache Auswertung 004](https://github.com/holmos-mikroskop/holmos/blob/master/einfache-auswertung_004.png)
+![Einfache Auswertung 004](https://github.com/holmos-mikroskop/holmos/blob/master/doku-img/einfache-auswertung_004.png)
 
 Für eine 3D Ansicht im Browser einfach ein Doppelklick im Ordner auf die index.html und der Browser öffnet sich und man kann sich mit der Maus auf dem Objekt umsehen und reinzoomen. 
 
@@ -52,4 +52,4 @@ Es sind gleichbedeutend:
 
 * * *
 
-![Einfache Auswertung 005](https://github.com/holmos-mikroskop/holmos/blob/master/einfache-auswertung_005.png)
+![Einfache Auswertung 005](https://github.com/holmos-mikroskop/holmos/blob/master/doku-img/einfache-auswertung_005.png)
