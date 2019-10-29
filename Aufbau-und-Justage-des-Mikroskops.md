@@ -1,6 +1,8 @@
 #  Justage 
 
-benötigte Zeit: ca. 5-30 Minuten, je nachdem, wie viel verstellt werden muss und wie viel Übung/Erfahrung du hast
+Benötigte Zeit: ca. 5-30 Minuten, je nachdem, wie viel verstellt werden muss und wie viel Übung/Erfahrung du hast
+
+----
 
 1. Der Laser sollte ungefähr gerade, längs des Aufbaus stehen und in die Mitte der Kamera treffen 
 2. Die Abstände der einzelnen Komponenten zueinander grob einstellen (siehe Bild):
