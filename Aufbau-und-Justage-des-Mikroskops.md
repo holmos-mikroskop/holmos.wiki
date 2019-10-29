@@ -59,7 +59,7 @@ Als erstes wird nur die untere Schiene betrachtet. Unser Referenzstrahl über de
 
 Tipp: Deck den Spiegel einfach mit einem Stück Papier ab.
 
-{{:unterricht:2016-2017:physik-angewandte-physik-praktisch-real:img_20180503_173906387_hdr.jpg?400|}} 
+![Justages mit Laserpointer](https://github.com/holmos-mikroskop/holmos/blob/master/doku-img/justage-laserpointer/justage-01.jpg)
 
 
 ### Schritt 1
@@ -67,8 +67,10 @@ Tipp: Deck den Spiegel einfach mit einem Stück Papier ab.
 Der Laser sollte ungefähr gerade, parallel zum Aufbau stehen. 
 Der Strahl sollte durch die Mitte des Objekts gehen (bzw. durch einen Teil des Objektes durchgehen) und in die Mitte der Kamera treffen. 
 
-{{:unterricht:2016-2017:physik-angewandte-physik-praktisch-real:img_20180503_174217421_hdr.jpg?400|}}  
-{{:unterricht:2016-2017:physik-angewandte-physik-praktisch-real:img_20180503_174224790_hdr.jpg?400|}}
+![Justages mit Laserpointer](https://github.com/holmos-mikroskop/holmos/blob/master/doku-img/justage-laserpointer/justage-02.jpg)
+
+![Justages mit Laserpointer](https://github.com/holmos-mikroskop/holmos/blob/master/doku-img/justage-laserpointer/justage-03.jpg)
+
 
 (Die Abstände der einzelnen Komponenten zueinander grob einstellen (siehe Bild): Bild Geogebra + Maßstab)
 
@@ -77,7 +79,10 @@ Der Strahl sollte durch die Mitte des Objekts gehen (bzw. durch einen Teil des O
 
 Der Strahl sollte möglichst mittig durch alle Komponenten gehen. Falls das nicht der Fall ist, solltest du deine Komponenten anpassen und erst im schlimmsten Fall den Laser
 
-Tipp: Halte ein weißes Papier vor oder hinter die Komponenten, um zu sehen wie der Laser dieses trifft. Dadurch gefährdest du deine Augen nicht. {{:unterricht:2016-2017:physik-angewandte-physik-praktisch-real:img_20180503_174023356_hdr.jpg?400|}}
+Tipp: Halte ein weißes Papier vor oder hinter die Komponenten, um zu sehen wie der Laser dieses trifft. Dadurch gefährdest du deine Augen nicht. 
+
+![Justages mit Laserpointer](https://github.com/holmos-mikroskop/holmos/blob/master/doku-img/justage-laserpointer/justage-04.jpg)
+
 
 generelle Einstellung der Komponenten:
 
@@ -95,9 +100,10 @@ Jetzt kümmern wir uns um unseren Referenzstrahl:
 Der Abstand zwischen Strahlteiler und Objekt sollte der Dicke zweier Bleistifte entsprechen. Der Strahl, der vom Strahlteiler nach oben abgelenkt wird, sollte einigermaßen mittig auf den Spiegel treffen. 
 
 
-{{:unterricht:2016-2017:physik-angewandte-physik-praktisch-real:img_20180503_174045090.jpg?400|}}
+![Justages mit Laserpointer](https://github.com/holmos-mikroskop/holmos/blob/master/doku-img/justage-laserpointer/justage-05.jpg)
 
-{{:unterricht:2016-2017:physik-angewandte-physik-praktisch-real:img_20180503_174251733.jpg?400|}}
+
+![Justages mit Laserpointer](https://github.com/holmos-mikroskop/holmos/blob/master/doku-img/justage-laserpointer/justage-06.jpg)
 
 
 ### Schritt 4
