@@ -1,4 +1,4 @@
-![Raspberry Pi](https://github.com/holmos-mikroskop/holmos/blob/master/doku-img/doku-img/raspberry-pi-draufsicht.jpg)
+![Raspberry Pi](https://github.com/holmos-mikroskop/holmos/blob/master/doku-img/doku-img/doku-img/raspberry-pi-draufsicht.jpg)
 
 ## Setup-Methode 1: Mit Tastatur und Bildschirm
 #### Voraussetzungen
@@ -78,7 +78,7 @@ Und fertig - der Raspberry loggt sich nun automatisch in das WLAN ein, sofern es
 
 ## Kamera anschließen und aktivieren
 
-![Abbildung fehlt](https://github.com/holmos-mikroskop/holmos/blob/master/doku-img/doku-img/abb-fehlt.png) 
+![Abbildung fehlt](https://github.com/holmos-mikroskop/holmos/blob/master/doku-img/doku-img/doku-img/abb-fehlt.png) 
 
 Abb.: Die Raspberry Pi Camera
 
@@ -96,7 +96,7 @@ Der _raspi-still_-Befehl nimmt ein Foto auf und speichert es (hier) unter image.
 Es folgen zwei historisch wichtige Bilder: Es handelt sich um die ersten, jemals aufgenommenen Bilder der AG!
 
 
-![Das erste Bild überhaupt](https://github.com/holmos-mikroskop/holmos/blob/master/doku-img/doku-img/first-light.jpg) ![Das zweite Bild überhaupt](https://github.com/holmos-mikroskop/holmos/blob/master/doku-img/doku-img/second-image.jpg)
+![Das erste Bild überhaupt](https://github.com/holmos-mikroskop/holmos/blob/master/doku-img/doku-img/doku-img/first-light.jpg) ![Das zweite Bild überhaupt](https://github.com/holmos-mikroskop/holmos/blob/master/doku-img/doku-img/doku-img/second-image.jpg)
 
 
 ## Kamera mit Python
