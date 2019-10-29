@@ -1,4 +1,4 @@
-![Raspberry Pi](https://github.com/holmos-mikroskop/holmos/blob/master/raspberry-pi-draufsicht.jpg)
+![Raspberry Pi](https://github.com/holmos-mikroskop/holmos/blob/master/doku-img/raspberry-pi-draufsicht.jpg)
 
 ## Setup-Methode 1: Mit Tastatur und Bildschirm
 #### Voraussetzungen
