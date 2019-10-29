@@ -12,7 +12,7 @@
 ![Schematischer Aufbau](https://github.com/holmos-mikroskop/holmos/blob/master/3D-druck/Positionsnummern%20mit%20Liste.PNG?raw=true)
 
 ###  Laser 
-Lichtverstärkung durch stimmulierte Emission von Strahlung → Laserlicht erfüllt bestimmte Anforderungen:
+Lichtverstärkung durch stimulierte Emission von Strahlung → Laserlicht erfüllt bestimmte Anforderungen:
 
 * kohärent
 * monochromatisch
