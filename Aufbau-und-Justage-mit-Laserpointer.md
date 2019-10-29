@@ -1,5 +1,7 @@
 In jedem Schritt solltest du alle Schrauben fest anziehen. Sonst musst du immer wieder von vorne anfangen!
 
+----
+
 Als erstes wird nur die untere Schiene betrachtet. Unser Referenzstrahl über den Spiegel ignorieren wir für den Anfang.
 
 Tipp: Deck den Spiegel einfach mit einem Stück Papier ab.
