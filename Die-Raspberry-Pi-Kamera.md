@@ -1,5 +1,3 @@
-# Die Raspberry-Pi-Kamera
-
 ## Hardware
 Die Kamera hat eine native Auflösung von 2592 x 2464. Weiter unten befindet sich ein Link zur Tabelle, in der alle Auflösungen der Kamera aufgelistet werden. Die maximale Belichtungszeit liegt bei 10sec, die maximale Framerate bei 90. In der Realität sind diese Werte allerdings deutlich niedriger, insbesondere wenn die Bilder nicht mehr nur auf der GPU verarbeitet werden, sondern auch auf dem ARM Chip.
 
