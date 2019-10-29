@@ -1,5 +1,3 @@
-#  Justage 
-
 **Benötigte Zeit:** ca. 5 - 30 Minuten, je nachdem, wie viel verstellt werden muss und wie viel Erfahrung du hast
 
 **Benötigte Werkzeuge:**
