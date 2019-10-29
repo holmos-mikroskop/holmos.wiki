@@ -48,8 +48,3 @@ Das Objektiv, zwischen Objekt und Kamera, vergrößert die Aufnahme, damit man a
 
 Auf die Kamera sollen am Ende beide Laserstrahlen treffen. Der RaspberryPi, der an die Kamera angeschlossen ist, rechnet aus dem Unterschied der Wellen vom 1. und 2. Laserstrahl unser 3D-Bild aus. Mehr dazu später.
 
-
-## 2 Möglichkeiten
-
-1. Aufbau und Justage mit Laserpointer
-2. Aufbau und Justage mit Laserdiode
