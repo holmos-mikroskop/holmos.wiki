@@ -1,3 +1,7 @@
+**[Worum geht es in diesem Projekt?](https://github.com/holmos-mikroskop/holmos)**
+
+----
+
 # Inhalte
 
 ## (A) Raspberry Pi
