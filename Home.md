@@ -1,22 +1,28 @@
-# Digital-holographisches Mikroskop for OpenScience (HolMOS)
+# Inhalte
 
+## (A) Raspberry Pi
 
-In diesem Projekt wurde von 2016 bis 2019 in Kooperation von Schüler/innen, Lehrer/innen und Forschern des Fraunhofer-Instituts für Physikalische Messtechnik IPM ein **digital-holographisches Mikroskop entwickelt**, das für Schulen, andere Bildungseinrichtungen und alle Interessierten erschwinglich ist. Die Komponenten sind entweder günstig zu kaufen oder per 3D-Druck herstellbar und können selbst mit Hilfe von Anleitungen zusammen gebaut werden. 
+1. [Inbetriebnahme von Raspberry Pi und Kamera](https://github.com/holmos-mikroskop/holmos/wiki/Inbetriebnahme-von-Raspberry-Pi-und-Kamera)
+2. [Die Raspberry-Pi-Kamera](https://github.com/holmos-mikroskop/holmos/wiki/Die-Raspberry-Pi-Kamera)
+3. [OpenCV - Zugriff auf die Kamera](https://github.com/holmos-mikroskop/holmos/wiki/OpenCV---Zugriff-auf-die-Kamera)
+4. [HoloView](https://github.com/holmos-mikroskop/holmos/wiki/HoloView)
 
-Das Mikroskop ermöglicht 3D-Darstellungen von Objekten, die mit Hilfe des klassischen Lichtmikroskops weniger gut erforschbar sind. 
+## (B) Code
 
+1. [Anleitung zum Installieren von Anaconda zum Anzeigen von Jupyter Notebooks](https://github.com/holmos-mikroskop/holmos/wiki/Installieren-von-Anaconda-zum-Anzeigen-von-Jupyter-Notebooks)
+1. [Klonen von GitHub](https://github.com/holmos-mikroskop/holmos/wiki/Klonen-von-GitHub)
+1. [Anleitung zum Benutzen des Auswertungsalgorithmus](https://github.com/holmos-mikroskop/holmos/wiki/Anleitung-zum-Benutzen-des-Auswertungsalgorithmus)
+1. [Einfache Auswertung](https://github.com/holmos-mikroskop/holmos/wiki/Einfache-Auswertung)
+1. [Auswertung eines Interferenzbildes](https://github.com/holmos-mikroskop/holmos/wiki/Auswertung-eines-Interferenzbildes)
+1. [Auswertung in C++](https://github.com/holmos-mikroskop/holmos/wiki/Auswertung-in-C-plus-plus)
 
-## Technische Dokumentation 
-Auf den folgenden Seiten finden sich die technische Anleitungen sowie die Dateien für den 3D-Druck. 
+## (C) 3D-Druck
 
-## Dokumentation des Projekverlaufs
+1. [Allgemeine Hinweise zum 3D-Druck](https://github.com/holmos-mikroskop/holmos/wiki/3D-Druck:-Allgemeine-Hinweise-und-Ablauf)
+2. [Druckdateien](https://github.com/holmos-mikroskop/holmos/tree/master/3D-druck)
+3. [Teileliste](https://github.com/holmos-mikroskop/holmos/blob/master/3D-druck/teileliste.xlsx)
 
-Der Verlauf des Projekts ist hier dokumentiert (in umgekehrt chronologischer Reihenfolge): [Projektdokumentation](https://freiburg-seminar.de/stichwort/holmos/)
-
-## Kooperationspartner
-
-Das Projekt HolMOS wurde in Kooperation des [Freiburg-Seminars für Mathematik und Naturwissenschaften](https://freiburg-seminar.de/stichwort/holmos/) mit dem [Fraunhofer-Instituts für Physikalische Messtechnik IPM](https://www.ipm.fraunhofer.de) in Freiburg durchgeführt. 
-
-
-
-
+## (D) Aufbau des Mikropskops
+1. [Aufbau und Beschreibung der Komponenten](https://github.com/holmos-mikroskop/holmos/wiki/Beschreibung-der-Komponenten)
+    1. [Aufbau und Justage mit Laserpointer](https://github.com/holmos-mikroskop/holmos/wiki/Aufbau-und-Justage-mit-Laserpointer)
+    1. [Aufbau und Justage mit Laserdiode](https://github.com/holmos-mikroskop/holmos/wiki/Aufbau-und-Justage-mit-Laserdiode)
