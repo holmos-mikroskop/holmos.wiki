@@ -30,3 +30,7 @@
 1. [Aufbau und Beschreibung der Komponenten](https://github.com/holmos-mikroskop/holmos/wiki/Beschreibung-der-Komponenten)
     1. [Aufbau und Justage mit Laserpointer](https://github.com/holmos-mikroskop/holmos/wiki/Aufbau-und-Justage-mit-Laserpointer)
     1. [Aufbau und Justage mit Laserdiode](https://github.com/holmos-mikroskop/holmos/wiki/Aufbau-und-Justage-mit-Laserdiode)
+
+----
+
+[Häufige Fehler](https://github.com/holmos-mikroskop/holmos/wiki/Häufige-Fehler)
