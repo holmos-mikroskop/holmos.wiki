@@ -29,7 +29,6 @@
 * Ab und zu den Druck beaufsichtigen, 
 * Wenn fertig: warten bis Druckbett/Heizplatte abgekühlt ist und Teile vorsichtig entfernen, 
 * Teile reinigen, Stützmaterial entfernen.
-
 * Auf Menge der gebrauchten Bauteile beim Drucken achten
 
 
