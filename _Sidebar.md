@@ -1,4 +1,4 @@
-**Inhalt**
+**Übersicht**
 
 * [Home/Inhalt](https://github.com/holmos-mikroskop/holmos/wiki)
 * [Ideen für Präparate](https://github.com/holmos-mikroskop/holmos/wiki/Ideen-für-Präparate)
