@@ -2,7 +2,7 @@
 
 ----
 
-# (1) Inhalte
+# Inhalte
 
 ## Raspberry Pi
 
