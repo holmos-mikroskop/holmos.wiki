@@ -2,7 +2,7 @@
 
 ----
 
-# Inhalte
+# Aufbau und Code
 
 ## Raspberry Pi
 
