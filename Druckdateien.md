@@ -1,1 +1,0 @@
-Die Druckdateien befinden sich im [Repository](https://github.com/holmos-mikroskop/holmos/tree/master/3D-druck). 
