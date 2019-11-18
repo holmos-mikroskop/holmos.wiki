@@ -29,8 +29,8 @@
 ## 3D-Druck
 
 1. [Allgemeine Hinweise zum 3D-Druck](https://github.com/holmos-mikroskop/holmos/wiki/3D-Druck:-Allgemeine-Hinweise-und-Ablauf)
-2. [Druckdateien](https://github.com/holmos-mikroskop/holmos/wiki/Druckdateien)
-3. [Teileliste](https://github.com/holmos-mikroskop/holmos/blob/master/3D-druck/teileliste.xlsx)
+2. [Druckdateien](https://github.com/holmos-mikroskop/holmos/tree/master/3D-druck) → Link zum Repository
+3. [Teileliste](https://github.com/holmos-mikroskop/holmos/blob/master/3D-druck/teileliste.xlsx) → Link zum Repository
 
 
 ----
