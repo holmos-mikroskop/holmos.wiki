@@ -1,6 +1,6 @@
 **Inhalt**
 
-1. [Startseite/Inhalt](https://github.com/holmos-mikroskop/holmos/wiki)
-2. [Ideen für Präparate](https://github.com/holmos-mikroskop/holmos/wiki/3.-Ideen-für-Präparate)
-3. [Physikalische Grundlagen](https://github.com/holmos-mikroskop/holmos/wiki/4.-Physikalische-Grundlagen)
-4. [Literatur und vertiefende Theorie](https://github.com/holmos-mikroskop/holmos/wiki/Literatur-und-vertiefende-Theorie)
+* [Home/Inhalt](https://github.com/holmos-mikroskop/holmos/wiki)
+* [Ideen für Präparate](https://github.com/holmos-mikroskop/holmos/wiki/3.-Ideen-für-Präparate)
+* [Physikalische Grundlagen](https://github.com/holmos-mikroskop/holmos/wiki/4.-Physikalische-Grundlagen)
+* [Literatur und vertiefende Theorie](https://github.com/holmos-mikroskop/holmos/wiki/Literatur-und-vertiefende-Theorie)
