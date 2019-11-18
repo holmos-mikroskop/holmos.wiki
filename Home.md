@@ -19,6 +19,8 @@
 
 ## Code
 
+In dieser Dokumentation sind mehrere Varianten der Software dargestellt, wie sie sich im Laufe des Projekts entwickelt haben. Sie müssen für den Nachbau nicht alle nachvollzogen werden. 
+
 1. [Anleitung zum Installieren von Anaconda zum Anzeigen von Jupyter Notebooks](https://github.com/holmos-mikroskop/holmos/wiki/Installieren-von-Anaconda-zum-Anzeigen-von-Jupyter-Notebooks)
 1. [Klonen von GitHub](https://github.com/holmos-mikroskop/holmos/wiki/Klonen-von-GitHub)
 1. [Anleitung zum Benutzen des Auswertungsalgorithmus](https://github.com/holmos-mikroskop/holmos/wiki/Anleitung-zum-Benutzen-des-Auswertungsalgorithmus)
