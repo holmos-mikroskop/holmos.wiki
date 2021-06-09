@@ -8,4 +8,4 @@
 ## Einfache Auswertung 
 1. Achten Sie auf Tippfehler.
 1. Achten Sie darauf, dass Sie und die Dateien sich im richtigen Ordner befinden.
-1. Achten sie auf aussagekräftige und nicht redundante Dateinamen
+1. Achten Sie auf aussagekräftige und nicht redundante Dateinamen
